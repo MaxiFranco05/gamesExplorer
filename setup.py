@@ -11,7 +11,7 @@ setup(
     url='https://github.com/MaxiFranco05/gamesExplorer',
     packages=find_packages(),
     install_requires=[
-        'requests==2.32.3',
+        'requests==2.33.0',
         'lxml==6.1.0'
     ],
     classifiers=[
